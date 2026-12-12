@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.afk.lowfps.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["FramerateMixin", "TickCapMixin", "SignScreenAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
